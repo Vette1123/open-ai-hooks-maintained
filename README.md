@@ -6,7 +6,7 @@
 
 > Forked from [jonrhall/openai-streaming-hooks](https://github.com/jonrhall/openai-streaming-hooks), which is no longer maintained. This fork keeps it up to date.
 
-> Provides a [custom React Hook](https://react.dev/learn/reusing-logic-with-custom-hooks) that calls OpenAI Chat Completions APIs with [streaming support](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_stream_completions.ipynb) enabled by [ReadableStreams](https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream).
+> Provides a [custom React Hook](https://react.dev/learn/reusing-logic-with-custom-hooks) that calls OpenAI Chat Completions APIs with [streaming support](https://github.com/openai/openai-cookbook/blob/c57984af4a98bdca7fc46ac461f32e184ee98ad9/examples/How_to_stream_completions.ipynb) enabled by [ReadableStreams](https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream).
 
 The library then adds metadata about the transaction to every Completion response, such as:
 
