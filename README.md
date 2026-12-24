@@ -190,3 +190,7 @@ npm run example
 - This package accepts contributions in the form of Pull Requests against the `main` branch.
 - Please follow the coding format as put forth in the ESLint and Prettier definitions used in the package.
 - Please include passing unit tests for all new code and functionality. They are mandatory for PR acceptance in most cases.
+
+---
+
+Maintained by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/open-ai-hooks-maintained)).
